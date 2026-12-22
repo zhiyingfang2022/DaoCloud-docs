@@ -71,6 +71,16 @@ nav:
                       - 远端文件预热: drun/hydra/file-storage/file-preheat.md
                       - 文件存储扩容: drun/hydra/file-storage/file-scale.md
                   - API Key 管理: drun/hydra/apikey.md
+                  - API 参考:
+                      - 接口概览: drun/hydra/api/index.md
+                      - 模型列表: drun/hydra/api/models.md
+                      - 对话补全: drun/hydra/api/chat.md
+                      - 文本补全: drun/hydra/api/completions.md
+                      - Responses: drun/hydra/api/responses.md
+                      - Anthropic Messages: drun/hydra/api/messages.md
+                      - 图像: drun/hydra/api/images.md
+                      - 音频: drun/hydra/api/audio.md
+                      - 视频: drun/hydra/api/videos.md
                   - 用量统计: drun/hydra/usage.md
               - 运维管理:
                   - 模型广场管理: drun/hydra/oam/index.md
