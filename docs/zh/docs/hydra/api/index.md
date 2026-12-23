@@ -22,6 +22,19 @@ curl "$BASE_URL/chat/completions" \
 
 以下接口是否可用以及支持的参数取决于实际部署和所选模型。
 
+| 参考文档 | 用途 |
+| --- | --- |
+| [模型列表](models.md) | 查看当前 API Key 有权访问的模型。 |
+| [对话补全](chat.md) | 根据消息生成回复，支持单次和批量对话。 |
+| [文本补全](completions.md) | 根据提示文本生成后续内容。 |
+| [Responses](responses.md) | 使用兼容 OpenAI Responses API 的接口生成回复。 |
+| [Anthropic Messages](messages.md) | 使用兼容 Anthropic Messages API 的接口发送消息。 |
+| [图像](images.md) | 根据文本生成图像或基于已有图像进行编辑。 |
+| [音频](audio.md) | 将文本合成为语音或将音频转写为文本。 |
+| [视频](videos.md) | 生成视频，以及查询、删除视频任务和下载结果。 |
+
+下表按请求方法和路径列出了各接口：
+
 | 方法和路径 | 说明 | 参考文档 |
 | --- | --- | --- |
 | `GET /v1/models` | 列出可用模型 | [模型列表](models.md) |
